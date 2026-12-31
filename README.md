@@ -1,29 +1,37 @@
-# 📘 Beginner Data Analysis with Python
+# Beginner Data Analysis with Python
 
-This project is a **starter-level Jupyter Notebook** designed to introduce the basic concepts of data analysis using Python. It serves as a foundational exercise in working with Python libraries such as **Pandas** and **NumPy**, performing **basic calculations**, and understanding **numerical data manipulation**.
+A Jupyter notebook for people who are new to Python and data analysis. It starts with simple calculations and ends with your first charts.
 
-## 🔍 Key Topics Covered
+## What you'll learn
 
-- 📦 Importing essential data analysis libraries
-- ➗ Performing basic arithmetic operations in Python
-- 🔢 Exploring and manipulating numbers using variables
-- 🧠 Building early familiarity with Python syntax and logic
+1. Basic calculations, text, and lists in Python
+2. The two main pandas structures: Series and DataFrame
+3. How to add and delete columns
+4. How to explore data with bar charts, count plots, and box plots
 
-## 🎯 Purpose
+## Files
 
-This notebook is intended for **absolute beginners** in Python and data analysis. It is ideal for:
-- First-time data learners
-- Students in introductory data science or analytics courses
-- Practitioners looking to refresh Python fundamentals
+| File | What it is |
+| --- | --- |
+| [beginner_data_analysis.ipynb](./beginner_data_analysis.ipynb) | The notebook, with all results and charts |
 
-## 📁 File
+The example data is made up and written inside the notebook, so there is nothing else to download.
 
-- `Begginer Data Analayse.ipynb` – The main notebook for learning and experimentation
+## Run it yourself
 
-## 🚀 How to Use
+Download this repository, open a terminal in its folder, then run:
 
-1. Download or clone the repository.
-2. Open the notebook in Jupyter Notebook or Google Colab.
-3. Run cells and explore each section step by step.
+```bash
+pip install -r requirements.txt
+jupyter notebook beginner_data_analysis.ipynb
+```
 
-Happy Learning! 🧠📊
+You can also open the notebook in Google Colab.
+
+## Next step
+
+Try [Real-World Data Analysis](https://github.com/Xayeesi8877/RealWorld_Data_Analysis), which works with larger datasets.
+
+## Author
+
+[Abdikadir Hussein Elmi](https://github.com/Xayeesi8877)
