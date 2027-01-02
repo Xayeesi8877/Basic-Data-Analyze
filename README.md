@@ -30,7 +30,7 @@ You can also open the notebook in Google Colab.
 
 ## Next step
 
-Try [Real-World Data Analysis](https://github.com/Xayeesi8877/RealWorld_Data_Analysis), which works with larger datasets.
+Try [Real-World Data Analysis](https://github.com/Xayeesi8877/real-world-data-analysis), which works with larger datasets.
 
 ## Author
 
